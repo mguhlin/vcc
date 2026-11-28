@@ -1,6 +1,6 @@
 # Desktop integration and packaging
 
-Read for Windows, macOS or Linux adapters and releases. Qualify OS/CPU/runtime combinations separately. A self-contained executable, portable archive, offline installer and authenticated publisher are independent properties.
+Read for Windows, macOS or Linux adapters and releases. Qualify OS/CPU/runtime combinations separately. A self-contained executable, portable archive, offline installer and authenticated publisher are independent properties. For Wails-specific bindings, production embeds, CSP/navigation confinement, WebView2 `UserDataFolder`, macOS Edit menus, and CLI/Taskfile packaging rules, also read [wails.md](wails.md).
 
 ## Qualify native authority and output
 
@@ -26,7 +26,7 @@ Webview-based applications may require WebView2. Microsoft separates the small E
 
 If promising clean offline installation, package a publisher-verified full standalone installer, record its identity and handle failure/reboot results; a bootstrapper cannot satisfy that promise. Verify required runtime installation independently, then launch the packaged application and complete its task while offline. Record runtime absent/present cases and per-user/machine permissions. A ZIP depending on a preinstalled runtime must state the prerequisite. Do not call an x64 program physically ARM-qualified merely because emulation exists.
 
-Sign the executable/installer where trusted distribution requires it and verify final Authenticode policy/publisher. Signing can change bytes, so hash final outputs and link them to input evidence. Keep credentials isolated and do not bypass OS protections as a workaround. ([SignTool signing](https://learn.microsoft.com/en-gb/windows/win32/seccrypto/using-signtool-to-sign-a-file), [SignTool verification](https://learn.microsoft.com/en-us/windows/win32/seccrypto/signtool))
+Sign the executable/installer where trusted distribution requires it and verify final Authenticode policy/publisher. When packaging an installer (such as NSIS), sign the compiled application binary *before* packing, then sign the resulting installer. Signing can change bytes, so hash final outputs and link them to input evidence. Keep credentials isolated and do not bypass OS protections as a workaround. ([SignTool signing](https://learn.microsoft.com/en-gb/windows/win32/seccrypto/using-signtool-to-sign-a-file), [SignTool verification](https://learn.microsoft.com/en-us/windows/win32/seccrypto/signtool))
 
 Exercise ordinary-user install, upgrade, cancelled install, path with spaces/non-ASCII, read-only/disk-full errors and uninstall. Removal should target registered/shipped files and respect user-created files and the stated retention policy.
 

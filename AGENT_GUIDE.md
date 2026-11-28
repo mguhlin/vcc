@@ -10,7 +10,7 @@ These are instruction files an agent reads and follows. The guide pages are docu
 - Security review and authorized security repairs: `securevcc`.
 - Education privacy, accessibility, and institutional-review questions: `edu-compliance`.
 - Troubleshooting, stabilization, and repair/rebuild/retire triage: `vibe-code-rescue`.
-- Go apps across desktop, Android, and browsers: `go-app-builder`. Its complete ZIP includes platform references and a project prompt.
+- Standalone Go/Wails desktop and shared-Go apps across Windows, macOS, Linux, Android, iOS, and browsers: `go-app-builder`. Its complete ZIP includes platform references and a project prompt.
 - Learning, productivity, and application development: select one of the 27 named skills in the directory.
 
 Use only the skills needed for the user's task. Create or install the entire collection only when the user requests it.

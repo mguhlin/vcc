@@ -13,8 +13,13 @@ localization, managed-device, memory and connectivity constraints.
 Current code: inspect the provided repository/files; preserve working behavior,
 formats, exports, translations and unrelated changes.
 Mode: infer plan, build, port, review or release from my request.
-Required platforms: Windows, macOS, Linux, Android and browser unless I narrow
-that list. Inventory exact OS/CPU/runtime/ABI baselines; do not invent support.
+Target profile and platforms: infer from my request—either a standalone Go/Wails
+desktop app (Windows, macOS, Linux) or a multi-platform shared-Go build covering
+Windows, macOS, Linux, Android APK/AAB, iOS, and/or browser. Read only the
+platform references needed for the chosen targets; inventory exact OS/CPU/runtime/ABI
+baselines and do not invent support.
+Standalone deliverable (when desktop): clarify whether I want a portable binary/folder,
+an offline native installer, or a bundled-runtime package.
 Platform constraints: use existing stack/dependency rules and distribution channels.
 Offline/local processing: default new builds to independent local/offline operation
 unless requested features require a disclosed network/service route. Distinguish
@@ -47,6 +52,6 @@ artifacts. Do not claim execution, offline readiness, legal conformance,
 accessibility certification or store approval without the corresponding evidence.
 ```
 
-Use [architecture](references/architecture.md) for contracts, [desktop](references/desktop.md), [Android](references/android.md) or [browser](references/browser.md) for adapters, and [validation/release](references/validation-release.md) for evidence. The [sources](references/sources.md) distinguish documented mechanisms from decisions still requiring project-specific verification.
+Use [architecture](references/architecture.md) for contracts, [Go/Wails](references/wails.md) for standalone Wails apps, [desktop](references/desktop.md), [Android](references/android.md), [iOS](references/ios.md), or [browser](references/browser.md) for platform adapters, and [validation/release](references/validation-release.md) for evidence. The [sources](references/sources.md) distinguish documented mechanisms from decisions still requiring project-specific verification.
 
 Original educational prose by Miguel Guhlin for [VCC](https://mguhlin.github.io/vcc/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Linked materials retain their own terms.

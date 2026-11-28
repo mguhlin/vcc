@@ -1,6 +1,6 @@
 ---
 name: go-app-builder
-description: Plan, build, port, review, or prepare releases of shared Go applications for Windows, macOS, Linux, Android, and browsers, with explicit platform adapters, interoperability, accessible tasks, security boundaries, and target-specific evidence.
+description: Plan, build, port, review, or prepare releases of standalone Go/Wails desktop apps and shared-Go applications for Windows, macOS, Linux, Android APKs, iOS, and browsers, with explicit platform adapters, interoperability, accessible tasks, security boundaries, and target-specific evidence.
 ---
 
 # Go App Builder
@@ -25,9 +25,9 @@ Proceed with stated, low-risk assumptions when facts are absent. Ask only for de
 
 ## Define the product and platform contract
 
-Record the primary task, audience, current code, required targets, offline meaning, data sensitivity, accessibility/localization needs, allowed dependencies, and acceptance criteria. For a new build, default to independent local/offline processing unless the user requests network/service features; a first hosted browser visit still requires asset delivery. Do not expand a local utility into SaaS, accounts, AI, telemetry, or legal pages without a product requirement.
+Record the primary task, audience, current code, required targets, deliverable profile, offline meaning, data sensitivity, accessibility/localization needs, allowed dependencies, and acceptance criteria. Select only the requested target profile—such as a **standalone Go/Wails desktop app** (Windows, macOS, Linux) or a **multi-platform shared-Go suite** (adding Android APK/AAB, iOS, or browser)—so unused targets do not distort architecture or checklists. For standalone desktop builds, distinguish a **portable single binary/folder**, an **offline native installer**, and a **bundled-runtime package**. For a new build, default to independent local/offline processing unless the user requests network/service features; a first hosted browser visit still requires asset delivery. Do not expand a local utility into SaaS, accounts, AI, telemetry, or legal pages without a product requirement.
 
-Create a compact feature matrix: feature/task; input/output semantics; target adapter; native permission/runtime; fallback; limits; cancellation/recovery; evidence. Mark `SUPPORTED`, `DEGRADED`, `UNSUPPORTED`, or `UNKNOWN` separately from test results. Compare successful outcomes, not similarly named buttons. Record exact OS/architecture/minimum OS and runtime coordinates; Android SDK/ABI and Linux libc/GUI ABI need their own fields. A cross-build is not physical-device qualification.
+Create a compact feature matrix: feature/task; input/output semantics; target adapter; native permission/runtime; fallback; limits; cancellation/recovery; evidence. Mark `SUPPORTED`, `DEGRADED`, `UNSUPPORTED`, or `UNKNOWN` separately from test results. Compare successful outcomes, not similarly named buttons. Record exact OS/architecture/minimum OS and runtime coordinates; Android SDK/ABI, iOS deployment target/Xcode/device slices, and Linux libc/GUI ABI need their own fields. A cross-build or simulator run is not physical-device qualification.
 
 Use [architecture.md](references/architecture.md) for decision records, portable format contracts, and a minimal application manifest. Keep these records small enough to maintain with the implementation.
 
@@ -35,9 +35,9 @@ Use [architecture.md](references/architecture.md) for decision records, portable
 
 Prefer a UI-independent Go core for validation, transformations, and stable format semantics, with adapters for files, permissions, storage, clipboard, printing, navigation, lifecycle and UI. Core APIs take bounded bytes/streams or already-authorized resources, not renderer paths or framework windows. Give asynchronous operations stable IDs, typed errors, progress and cancellation semantics.
 
-Evaluate alternatives against the existing product. A desktop webview can reuse a proven web interface; a native Go toolkit can suit a simpler task; native Android UI can call a narrow Go AAR facade; a browser wrapper can run the core as `js/wasm`. Fyne, Gio, Wails, and native hosts have different native dependencies and accessibility behavior. Verify exact pinned-release capabilities through primary documentation and a small end-to-end spike before committing to a stack.
+Evaluate alternatives against the existing product. A Go/Wails desktop webview can reuse a proven web interface or embed a zero-Node vanilla HTML/CSS/JS UI for small standalone utilities; a native Go toolkit can suit a simpler task; native Android UI can call a narrow Go AAR facade; native SwiftUI/UIKit on iOS can call a narrow Go XCFramework; a browser wrapper can run the core as `js/wasm`. Fyne, Gio, Wails, and native hosts have different native dependencies and accessibility behavior. Verify exact pinned-release capabilities through primary documentation and a small end-to-end spike before committing to a stack.
 
-Do not repeat obsolete blanket framework assumptions: official Wails guidance distinguishes stable v3 desktop from experimental mobile. Recheck the selected version's compatibility contract, SDK and GUI requirements. Experimental Android support does not imply desktop dialog, window or filesystem parity. Toolkit documentation is evidence of a supported route, not proof that this application's dependencies or essential task work.
+Do not repeat obsolete blanket framework assumptions: official Wails guidance distinguishes stable v3 desktop from experimental iOS and Android mobile hosts. Recheck the selected version's compatibility contract, SDK and GUI requirements. Experimental mobile support does not imply desktop dialog, window or filesystem parity. Toolkit documentation is evidence of a supported route, not proof that this application's dependencies or essential task work.
 
 Preserve a mature JavaScript, WASM, or bundled interpreter engine when replacement would sacrifice compatibility. State honestly whether Go performs the processing, hosts another engine, or shares only a format contract. Separate implementations need independent interoperability and security evidence. Pin bundled snapshots/components with source revisions and hashes; avoid runtime executable downloads or dependence on another checkout. Include their maintenance and redistribution obligations.
 
@@ -51,7 +51,7 @@ Only introduce cryptography when required. Define authenticated metadata, algori
 
 ## Keep native authority outside the renderer
 
-Treat imported content, JavaScript, bridge calls, messages, CLI/config input, and framework event payloads as untrusted at their authority boundary. Enforce action-specific rights where reads, writes, deletes, execution or network transfers actually occur. Avoid generic privileged `ReadFile(path)` or `Run(command)` bindings.
+Treat imported content, JavaScript, bridge calls, messages, CLI/config input, second-instance launch arguments, custom URL schemes, and framework event payloads as untrusted at their authority boundary. Enforce action-specific rights where reads, writes, deletes, execution or network transfers actually occur. Bind narrow adapter structs rather than exposing raw domain or filesystem helpers; avoid generic privileged `ReadFile(path)` or `Run(command)` bindings. Constrain WebView CSP, prevent unintended file/origin navigation, and allowlist external URL schemes (`https://`) before launching a system browser.
 
 Native-issued capabilities must derive from a verified OS-selected resource. Bind them to resource, permitted operation, window/session, generation, lifetime and consumption/replay policy; revoke on reset, cancel and close. A token scoped correctly can still launder an attacker-chosen path if its issuer trusts a forged event.
 
@@ -85,8 +85,10 @@ Use semantic DOM controls for web interfaces where suitable; evaluate native too
 
 Read only the relevant platform references before implementing or qualifying those adapters:
 
+- [wails.md](references/wails.md): Wails v2 versus v3 contracts, portable/offline-installer/bundled-runtime modes, embedded production builds versus dev proxies, CSP/navigation/binding/single-instance security, WebView2 `UserDataFolder`, macOS Edit menus, and Wails packaging pipelines.
 - [desktop.md](references/desktop.md): native capabilities and child engines; Windows WebView2 full offline installer versus bootstrapper; macOS signing/notarization and extracted bundles; Linux GUI/libc dependencies and packaging.
 - [android.md](references/android.md): Go AAR/native alternatives versus PWA; SAF URI capabilities, lifecycle/background rules, backup/Keystore, ABI/page-size and signed APK/AAB verification.
+- [ios.md](references/ios.md): Go XCFramework/native SwiftUI-UIKit versus experimental Wails iOS; sandboxed document pickers and security-scoped URLs, scene/background limits, Keychain, `PrivacyInfo.xcprivacy`, signing and physical-device verification.
 - [browser.md](references/browser.md): matching Go wasm runtime, file fallbacks, workers, secure contexts, cache/update lifecycle, CSP/CORS, sandboxing and remote-server disclosures.
 
 Distinguish offline processing, first launch, clean installation and source build. Test each claim separately with its required caches/runtimes absent or provisioned. A PWA icon, a desktop archive or a dependency declaration does not prove offline readiness. Never substitute a remote server for local Go execution without explaining what leaves the device and obtaining authorization for the changed data flow.

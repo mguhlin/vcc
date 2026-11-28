@@ -95,7 +95,7 @@ See [MAINTAINING.md](MAINTAINING.md) for isolated setup, maintained-versus-gener
 
 ## Go App Builder
 
-[Go App Builder](https://mguhlin.github.io/vcc/guides/skills.html#go-app-builder) is a generic workflow for shared Go logic and platform-specific desktop, Android, and browser adapters. Its maintained folder is `skills/go-app-builder/`; the main instructions, project prompt, platform references, source guide, and optional agent metadata are available in [one skill ZIP](downloads/go-app-builder.zip), both collection bundles, and the complete VCC download. Reading the files requires no installation and does not execute an app.
+[Go App Builder](https://mguhlin.github.io/vcc/guides/skills.html#go-app-builder) is a generic workflow for standalone Go/Wails desktop applications and shared-Go Windows, macOS, Linux, Android APK/AAB, iOS, and browser adapters. Its maintained folder is `skills/go-app-builder/`; the main instructions, project prompt, platform references, source guide, and optional agent metadata are available in [one skill ZIP](downloads/go-app-builder.zip), both collection bundles, and the complete VCC download. Reading the files requires no installation and does not execute an app.
 
 The workflow separates feature parity from framework labels, offline operation from clean-machine offline installation, and passing compilation from installed-platform evidence. It integrates the four VCC review tracks and current upstream guidance without promising universal file-provider atomicity, secure erasure, native-event provenance, accessibility conformance, or app-store acceptance. The website itself remains a public static library; no application runtime, visitor upload, analytics, or external AI service is added.
 

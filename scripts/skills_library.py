@@ -138,19 +138,19 @@ def concept_image(item):
         text(48,430,'Release  /  Conditional  /  Hold',26)
         text(48,470,'A local pass is not Google approval.',22,'#3c546c')
     elif slug == 'go-app-builder':
-        text(48,112,'A shared core. Platform-aware adapters.',27)
-        box(232,142,496,64,'#dce7f2')
-        text(270,182,'Go logic + portable file formats',24)
+        text(48,112,'A shared Go/Wails core. Platform-aware adapters.',27)
+        box(212,142,536,64,'#dce7f2')
+        text(250,182,'Go + Wails logic & portable formats',24)
         for i,(label,detail) in enumerate([
-            ('Windows','Files + runtime'),('macOS','Files + signing'),
-            ('Linux','Files + libraries'),('Android','URIs + lifecycle'),
-            ('Browser','Wasm + fallback')
+            ('Windows','Wails + runtime'),('macOS','Wails + signing'),
+            ('Linux','Wails + libraries'),('Android','APK/AAB + SAF'),
+            ('iOS','Xcode + sandbox'),('Browser','Wasm + fallback')
         ]):
-            x=48+i*176
-            parts.append(f'<path d="M480 206V224H{x+80}V246" fill="none" stroke="#8499b0" stroke-width="2"/>')
-            box(x,246,160,110)
-            text(x+12,281,label,23,'#1c528d')
-            text(x+12,321,detail,17)
+            x=42+i*148
+            parts.append(f'<path d="M480 206V224H{x+68}V246" fill="none" stroke="#8499b0" stroke-width="2"/>')
+            box(x,246,136,110)
+            text(x+10,281,label,20,'#1c528d')
+            text(x+10,320,detail,15)
         line(48,394,912)
         text(48,430,'Open · work · cancel · save · clear',25)
         text(48,470,'Verify the installed artifact and every offline claim.',21,'#3c546c')
@@ -193,7 +193,7 @@ def render_skills(md):
             source_label=item.get('source_label','Upstream skill (CC0)')
             origin+=f' · <a href="{e(item["source"])}">{e(source_label)}</a>'
         if item.get('credit'):origin+=f' · {e(item["credit"])}'
-        reference_labels={'android':'Android','validation-release':'validation and release'}
+        reference_labels={'wails':'Go/Wails','android':'Android','ios':'iOS','validation-release':'validation and release'}
         references=''.join(
             f'<a href="../skills/{slug}/{e(file)}">Read {e(reference_labels.get(Path(file).stem,Path(file).stem.replace("-", " ")))}</a>'
             for file in item.get('support_files',[]) if file.startswith('references/')
