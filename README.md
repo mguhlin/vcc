@@ -89,6 +89,8 @@ The rescue addition extends the established guide layout and palette. The primar
 
 The Web Design featured guide incorporates a focused Modern Web Guidance adaptation in `WEB_DESIGN.md` and an educator explanation in `supplementals/MODERN_WEB_GUIDANCE.md`. It covers platform features, browser targets, fallbacks, text scaling, and measured loading/interaction improvements. The same source flows into `agent-skills/vcc-web-design/SKILL.md` and the all-skills bundle. Upstream code and CLI packages are linked resources, not runtime dependencies.
 
+The Web Design workflow also covers preservation baselines, task-based navigation, focused homepages, substantive topic collections, authentic trust evidence, and conditional guidance for learning catalogs and purchase journeys. It preserves product-specific terms and intent through sign-in, separates purchase consent from newsletters and release notifications, and distinguishes fixture results from observed provider delivery. These are reusable design lessons; no private business records, provider credentials, fixed homepage template, or new commerce/tracking integration is included.
+
 The Reusable Skills introduction pairs its explanation with compact toolbox artwork, capped at 320 CSS pixels on desktop and 280 on stacked layouts. It uses the open space beside the copy without enlarging the page hero.
 
 See [MAINTAINING.md](MAINTAINING.md) for isolated setup, maintained-versus-generated file boundaries, diagnostics, complete-archive verification, publishing checks, and recovery without discarding work.

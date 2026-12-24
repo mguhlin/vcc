@@ -38,6 +38,14 @@ Inspect the repository and user request. Produce a concise **Design Brief** with
 
 **For an existing application:** audit its current behavior and style before choosing a replacement. Favor minimal-diff improvements unless a rebuild was requested.
 
+### 2.1 Establish a preservation baseline for redesigns
+
+Before a substantial redesign, inventory current public routes, redirects, downloads, forms, search/filter behavior, supported languages, account entry points, and protected workflows. Record the source revision and preserve unrelated work. Keep a recoverable source/content snapshot outside public assets and distribution archives; back up persistent records separately if the change affects them.
+
+Compare older plans with current source, configuration, and the latest verified behavior. An earlier audit may describe a gate that has since opened, or an integration that remains unfinished. Separate **working now**, **implemented but unverified**, and **proposed** features. Do not infer availability from a catalog card, an old screenshot, or a successful mock.
+
+Record the invariants that must survive: indexed URLs, publication schedules and language gates, approved branding, current offers and prices, licenses, consent, account verification, role boundaries, and access to existing purchases. A visual redesign does not authorize a new offer, payment provider, subscription campaign, tracking system, or change to learner records.
+
 ## 3. Choose the page *shape* first, then the visual style
 
 Avoid the standard generated-landing-page pattern (`hero → three identical cards → testimonial → CTA`) unless it demonstrably fits the product.
@@ -111,6 +119,28 @@ Distinctive structural choice (not merely a new color):
 ```
 
 **Rule:** Once selected, use design tokens and component patterns consistently across the project. Do not reselect the aesthetic on every page.
+
+### 3.5 Design navigation, discovery, and homepage hierarchy together
+
+- **Name destinations by visitor tasks.** Separate primary navigation from account/purchase access and lower-frequency utilities. Make the existing-customer route easy to find. Preserve useful appearance, accessibility, and workspace controls when simplifying the header; relocate them deliberately rather than removing them.
+- **Use the homepage to orient and select.** State who the site serves, the useful outcome, and the next action early. Where a real instructor or founder is central to trust, place their approved portrait and relevant background near the offer. Give individual learning and organizational services distinct paths when both exist.
+- **Curate instead of duplicating the whole site.** Feature a small, useful selection and link to the complete catalog or resource library. Consolidate repeated topic, article, newsletter, and resource sections. Choose a section budget from the content and task; seven sections or three cards may fit one project but are not universal targets. Review the full rendered page on desktop and phone for repetition, excessive scrolling, and buried actions.
+- **Make discovery destinations substantive.** Topic links should open a relevant collection or a working filter, not an unrelated page or identical generic listing. Use consistent catalog metadata and shared components across cards, collections, and detail pages. Preserve draft, scheduled-publication, language, and access filters in every derived list.
+- **Keep mobile actions useful.** Provide a keyboard-operable menu with understandable open/close behavior and focus return. A fixed or sticky action should match the current page and remain supplementary to an in-flow action. Reserve space and test safe-area insets, narrow screens, text enlargement, dialogs, and focused controls so it cannot obscure content or trap users.
+
+Use real images, attributable testimonials, and verified affiliations when supplied and authorized. A written sample or worksheet can establish usefulness before an introduction video exists. Describe it accurately; do not label a text exercise as a video preview or invent endorsements to fill a layout.
+
+### 3.6 For learning catalogs and purchase journeys
+
+Apply this section when the project actually offers courses, recordings, licenses, or paid services; do not add commerce to a resource library merely to follow it.
+
+- **Explain the offer before asking for payment.** Show learning outcomes, audience and prerequisites, curriculum or activity steps, instructor, format, workload, access duration, price and tax treatment, renewal/refund terms, included materials, and how to get help as applicable. Distinguish recording runtime from total learning workload, and participation from the conditions for credit or a certificate. Do not imply institutional acceptance of credit without evidence.
+- **Preserve product boundaries.** Make individual access, organizational coverage, purchased editions, hosting, separately licensed tools, and future releases explicit. Keep product-specific terms consistent with the actual checkout offer using shared authoritative content where practical. A copy improvement must not silently alter an accepted offer, license scope, price, or access term.
+- **Carry intent through authentication.** Trace product action → sign-in → access email → verification → intended product action, including verification in a fresh browser or on another device. Keep the product destination in validated server-side state or equivalent trusted context; allow only intended destinations. Do not accept an arbitrary return URL or put secrets in navigation parameters. Restore intent without bypassing identity, consent, payment, tax, entitlement, or rate-limit checks.
+- **Tell the truth about availability and recovery.** Distinguish purchasable, planned, sold out, and unavailable/unknown states from the authoritative service. Explain separate checkout flows rather than implying a combined cart that does not exist. Provide a useful account/support route when availability cannot be checked or checkout is interrupted. A return from checkout is not proof of payment or entitlement.
+- **Keep consent streams distinct.** Purchasing, requesting help, joining a newsletter, and asking about one planned release are different actions. A personal notification request is not an automated mailing list. Promise automated confirmation, membership, unsubscribe, or delivery only after that specific integration is implemented and verified. Do not activate campaigns or broaden provider permissions as part of a redesign.
+
+For requested measurement, distinguish views and CTA clicks from server-confirmed purchases, completion, and net revenue. Define denominators, attribution, refund handling, consent, and retention before introducing collection. A redesign can document a measurement plan without installing trackers or claiming a conversion lift.
 
 ## 4. Anti-generic design requirements
 
@@ -266,6 +296,18 @@ KEY RISKS / ACCEPTANCE TESTS: ...
 - Run or manually inspect functional tasks, edge cases, accessibility, responsive behavior, security/data flows, and performance.
 - Execute tests/linters/scanners only when available and appropriate. Record tool name, outcome, and known coverage gaps.
 - Conduct an **anti-generic review**: If the design could be swapped into an unrelated SaaS landing page with only a name change, revisit the structure.
+
+For a redesign, compare the delivered routes and tasks with the preservation baseline. Select end-to-end checks for the changed journeys:
+
+| Changed surface | Useful acceptance evidence |
+|---|---|
+| Navigation and discovery | A first-time visitor reaches a relevant offering/resource; an existing customer finds their account; topic links and empty/reset states work. |
+| Responsive shell | Phone and desktop, keyboard menu dismissal and focus return, both themes when supported, enlarged text, and no-JavaScript core navigation where supported. Fixed actions do not cover content. |
+| Learning or commerce | Offer and product terms agree; intended product survives sign-in and fresh-device verification; invalid return destinations are rejected; existing purchases remain reachable. Use isolated fictional accounts and sandbox/mock payment and mail fixtures. |
+| Private or time-gated content | Public output, search, feeds, collections, sitemaps, metadata, and download archives preserve the existing role and publication boundaries. |
+| Provider-dependent feature | Separate fixture success, configured readiness, and actually observed delivery. A form readiness response does not establish inbox receipt; sandbox payment does not establish live paid fulfillment. |
+
+Keep test builds and production builds separate. If a scheduling or content fixture rebuilds the shared output, finish it before the final production build and browser checks, or give it an isolated output directory. Verify the intended release configuration after fixtures. Deploy dependent services in the order the project requires, then verify the served revision, affected public routes, account entry points, and downloads within existing authorization. Local passing checks do not establish a live result; page height and asset sizes do not establish field performance or increased sales.
 
 ### Gate E — SHIP: report transparently
 Provide a concise release summary:

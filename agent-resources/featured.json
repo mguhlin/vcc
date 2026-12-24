@@ -5,10 +5,10 @@
     "title": "Web design",
     "source": "WEB_DESIGN.md",
     "guide": "guides/design.html",
-    "description": "Plan, review, or improve a website for its audience and task. Use function-first design, Modern Web Guidance, native browser features, responsive layout, accessibility, performance evidence, and tested compatibility.",
+    "description": "Plan, review, or redesign websites around visitor tasks. Use function-first layouts, focused navigation and discovery, accessible responsive behavior, preserved account and purchase journeys, and evidence-based delivery.",
     "license": "CC-BY-4.0",
-    "use": "Review this project's audience, main task, page structure, and existing interactions. Apply the design workflow to the work I have requested and report relevant accessibility and browser checks. If I have requested review only, return findings before editing. Use the included Modern Web Guidance section to evaluate native controls, responsive layout, performance, and current browser compatibility while preserving deliberate fallbacks.",
-    "version": 2
+    "use": "Review this project's audience, main task, page structure, and existing interactions. Apply the design workflow to the work I have requested and report relevant accessibility and browser checks. If I have requested review only, return findings before editing. For redesigns, preserve routes, release gates, current offers, and account access; improve navigation and discovery, and trace any product action through sign-in to its intended destination. Separate verified features from proposals. Use the included Modern Web Guidance section to evaluate native controls, responsive layout, performance, and current browser compatibility while preserving deliberate fallbacks.",
+    "version": 3
   },
   {
     "name": "securevcc",
