@@ -374,5 +374,21 @@
     "support_files": [
       "references/policy-sources.md"
     ]
+  },
+  {
+    "slug": "write-with-a-clear-voice",
+    "title": "Write With a Clear Voice",
+    "category": "Writing and revision",
+    "summary": "Draft and revise nonfiction in your own voice. Explore ten writing techniques, compare edits and check what the evidence supports.",
+    "project": "Writing workshop",
+    "concept": "A draft claims everyone learned more. A revision reports what three teachers showed, then asks what evidence would establish learning.",
+    "origin": "Original VCC workshop by Miguel Guhlin",
+    "group": "Original VCC workflows",
+    "bundle": "downloads/write-with-a-clear-voice.zip",
+    "support_files": [
+      "references/find-the-story.webp",
+      "references/edit-the-story.webp"
+    ],
+    "use": "Use Write With a Clear Voice to revise my draft for its intended reader. Preserve my voice, keep uncertainty visible and never invent personal experience. Return clean copy and explain the most important change."
   }
 ]

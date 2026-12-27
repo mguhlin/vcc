@@ -126,6 +126,16 @@ def concept_image(item):
         text(572,338,'A−   A+   /   Timer',22)
         text(48,430,'Project · Present · Read on a phone · Print',25)
         text(48,470,'Keep the notes, controls, and reading layout together.',21,'#3c546c')
+    elif slug == 'write-with-a-clear-voice':
+        text(54,127,'What does the evidence support?',32,serif=True)
+        box(54,158,850,99)
+        text(78,194,'DRAFT',19,'#86341d')
+        text(78,234,'Everyone learned more.',27)
+        box(54,277,850,105,'#e5f5ee')
+        text(78,314,'REVISION',19,'#165944')
+        text(78,353,'Three teachers showed us how they organize ideas.',26)
+        text(54,430,'What would you need to see before claiming',24)
+        text(54,464,'that learning improved?',24)
     elif slug == 'android-release-audit':
         text(48,112,'Review the bytes you intend to publish.',27)
         box(48,148,330,206)

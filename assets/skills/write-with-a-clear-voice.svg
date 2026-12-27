@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+<title id="title">Writing workshop</title><desc id="desc">A draft claims everyone learned more. A revision reports what three teachers showed, then asks what evidence would establish learning.</desc>
+<rect width="960" height="520" fill="#dce7f2"/>
+<path d="M24 68H936V496H24Z" fill="#fff" stroke="#8499b0" stroke-width="2"/>
+<text x="24" y="44" font-family="Georgia,serif" font-size="30" fill="#152d48">Writing workshop</text>
+<text x="54" y="127" font-family="Georgia,serif" font-size="32" fill="#152d48">What does the evidence support?</text>
+<rect x="54" y="158" width="850" height="99" fill="#edf1f6" stroke="#8499b0"/>
+<text x="78" y="194" font-family="system-ui,sans-serif" font-size="19" fill="#86341d">DRAFT</text>
+<text x="78" y="234" font-family="system-ui,sans-serif" font-size="27" fill="#152d48">Everyone learned more.</text>
+<rect x="54" y="277" width="850" height="105" fill="#e5f5ee" stroke="#8499b0"/>
+<text x="78" y="314" font-family="system-ui,sans-serif" font-size="19" fill="#165944">REVISION</text>
+<text x="78" y="353" font-family="system-ui,sans-serif" font-size="26" fill="#152d48">Three teachers showed us how they organize ideas.</text>
+<text x="54" y="430" font-family="system-ui,sans-serif" font-size="24" fill="#152d48">What would you need to see before claiming</text>
+<text x="54" y="464" font-family="system-ui,sans-serif" font-size="24" fill="#152d48">that learning improved?</text>
+</svg>

@@ -323,6 +323,19 @@
       "support_files": [
         "references/policy-sources.md"
       ]
+    },
+    {
+      "name": "write-with-a-clear-voice",
+      "title": "Write With a Clear Voice",
+      "description": "Use for writing and revision. Draft and revise nonfiction in your own voice. Explore ten writing techniques, compare edits and check what the evidence supports.",
+      "source_url": "https://mguhlin.github.io/vcc/skills/write-with-a-clear-voice/SKILL.md",
+      "guide_url": "https://mguhlin.github.io/vcc/guides/skills.html#write-with-a-clear-voice",
+      "skill_url": "https://mguhlin.github.io/vcc/agent-skills/write-with-a-clear-voice/SKILL.md",
+      "license": "CC-BY-4.0",
+      "support_files": [
+        "references/find-the-story.webp",
+        "references/edit-the-story.webp"
+      ]
     }
   ]
 }
