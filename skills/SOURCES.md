@@ -98,3 +98,7 @@ Web Deck v5 is by Miguel Guhlin, published at [mguhlin/webdecks](https://github.
 ## Android Release Audit
 
 Original VCC educational guidance by Miguel Guhlin, CC BY 4.0, adapted from the creator-supplied ten-domain Google Play/Play Protect audit rubric. The adaptation distinguishes operational ratings from Google's decisions, channel-specific policy, direct APK versus Play updates, app versus provider OAuth, scoped evidence, applicable account/SDK/content requirements, and deletion/revocation failure tests. It makes no guarantee that zero findings clears Google scanning or review. Its policy sources link to official Google/Android documents; Google policy text, logos, SDKs, credentials, APKs and third-party scanners are not redistributed. The concept sketch is original code-drawn VCC artwork.
+
+## Write With a Clear Voice
+
+[Write With a Clear Voice](write-with-a-clear-voice/SKILL.md) is a writing workshop developed for VCC by Miguel Guhlin with AI assistance. It draws teaching ideas from George Orwell's *Politics and the English Language*, *Shooting an Elephant* and *Why I Write*, Joan Didion's *On Keeping a Notebook*, James Baldwin's *Notes of a Native Son*, William Zinsser's book *On Writing Well*, and Paul Graham's *The Age of the Essay*, *Write Simply*, *How to Write Usefully* and *Good Writing*. The exercises and illustrated staff meeting are original teaching examples. The optional Minto Pyramid structure draws on Barbara Minto's work. The source works remain with their respective rights holders.
