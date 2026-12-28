@@ -102,3 +102,7 @@ Original VCC educational guidance by Miguel Guhlin, CC BY 4.0, adapted from the 
 ## Write With a Clear Voice
 
 [Write With a Clear Voice](write-with-a-clear-voice/SKILL.md) is a writing workshop developed for VCC by Miguel Guhlin with AI assistance. It draws teaching ideas from George Orwell's *Politics and the English Language*, *Shooting an Elephant* and *Why I Write*, Joan Didion's *On Keeping a Notebook*, James Baldwin's *Notes of a Native Son*, William Zinsser's book *On Writing Well*, and Paul Graham's *The Age of the Essay*, *Write Simply*, *How to Write Usefully* and *Good Writing*. The exercises and illustrated staff meeting are original teaching examples. The optional Minto Pyramid structure draws on Barbara Minto's work. The source works remain with their respective rights holders.
+
+## Illustrated Field Guide
+
+[Illustrated Field Guide](illustrated-field-guide/SKILL.md) adapts the page structure of supplied examples from *The Art of Thinking* for classroom use. The instructions, prompt and fraction diagram are original. The reference images are not distributed.

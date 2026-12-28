@@ -336,6 +336,15 @@
         "references/find-the-story.webp",
         "references/edit-the-story.webp"
       ]
+    },
+    {
+      "name": "illustrated-field-guide",
+      "title": "Illustrated Field Guide",
+      "description": "Use for instructional design. Turn any subject into a printable black-and-white handout or a series of lessons with labeled diagrams and three practice steps.",
+      "source_url": "https://mguhlin.github.io/vcc/skills/illustrated-field-guide/SKILL.md",
+      "guide_url": "https://mguhlin.github.io/vcc/guides/skills.html#illustrated-field-guide",
+      "skill_url": "https://mguhlin.github.io/vcc/agent-skills/illustrated-field-guide/SKILL.md",
+      "license": "CC-BY-4.0"
     }
   ]
 }

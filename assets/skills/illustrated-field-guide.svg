@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+<title id="title">Illustrated Field Guide</title><desc id="desc">Two equal strips show that one half and two fourths end at the same point. Readers draw eighths and explain the match.</desc>
+<rect width="960" height="520" fill="#dce7f2"/>
+<path d="M24 68H936V496H24Z" fill="#fff" stroke="#8499b0" stroke-width="2"/>
+<text x="24" y="44" font-family="Georgia,serif" font-size="30" fill="#152d48">Illustrated Field Guide</text>
+<text x="60" y="122" font-family="Georgia,serif" font-size="34" fill="#152d48">1. Why does one half equal two fourths?</text>
+<path d="M60 144H895" stroke="#c5d1df" stroke-width="2"/>
+<rect x="145" y="168" width="320" height="54" fill="#24384c" stroke="#8499b0"/>
+<rect x="465" y="168" width="320" height="54" fill="#fff" stroke="#8499b0"/>
+<text x="810" y="205" font-family="system-ui,sans-serif" font-size="27" fill="#152d48">1/2</text>
+<rect x="145" y="239" width="160" height="54" fill="#24384c" stroke="#8499b0"/>
+<rect x="305" y="239" width="160" height="54" fill="#24384c" stroke="#8499b0"/>
+<rect x="465" y="239" width="160" height="54" fill="#fff" stroke="#8499b0"/>
+<rect x="625" y="239" width="160" height="54" fill="#fff" stroke="#8499b0"/>
+<text x="810" y="276" font-family="system-ui,sans-serif" font-size="27" fill="#152d48">2/4</text>
+<path d="M60 321H895" stroke="#c5d1df" stroke-width="2"/>
+<text x="60" y="365" font-family="Georgia,serif" font-size="27" fill="#152d48">Same whole, same amount</text>
+<text x="60" y="407" font-family="system-ui,sans-serif" font-size="23" fill="#152d48">Both shaded parts end at</text>
+<text x="60" y="442" font-family="system-ui,sans-serif" font-size="23" fill="#152d48">the same point.</text>
+<path d="M478 342V465" stroke="#8499b0" stroke-width="2"/>
+<text x="510" y="362" font-family="system-ui,sans-serif" font-size="21" fill="#152d48">TRY IT</text>
+<text x="510" y="397" font-family="system-ui,sans-serif" font-size="21" fill="#152d48">1   Draw a strip of eighths.</text>
+<text x="510" y="429" font-family="system-ui,sans-serif" font-size="21" fill="#152d48">2   Shade the same amount.</text>
+<text x="510" y="461" font-family="system-ui,sans-serif" font-size="21" fill="#152d48">3   Explain the match.</text>
+</svg>

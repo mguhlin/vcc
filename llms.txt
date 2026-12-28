@@ -1,6 +1,6 @@
 # Vibe-Coding Center
 
-> 33 instruction-only skills: 4 featured guides and 29 reusable workflows.
+> 34 instruction-only skills: 4 featured guides and 30 reusable workflows.
 
 Read AGENT_GUIDE.md when the user asks to create or use a VCC skill. Select the skill matching the task. Follow the user's project instructions and existing authorization.
 
@@ -8,7 +8,7 @@ Read AGENT_GUIDE.md when the user asks to create or use a VCC skill. Select the 
 
 - [Agent directions](https://mguhlin.github.io/vcc/AGENT_GUIDE.md): selection, creation, validation, and use.
 - [Structured directory](https://mguhlin.github.io/vcc/agent-skills.json): names, descriptions, sources, guides, and skill URLs.
-- [All skill files](https://mguhlin.github.io/vcc/downloads/vcc-agent-skills.zip): 33 local skill folders; no executable installer.
+- [All skill files](https://mguhlin.github.io/vcc/downloads/vcc-agent-skills.zip): 34 local skill folders; no executable installer.
 
 ## Featured guides
 
@@ -48,3 +48,4 @@ Read AGENT_GUIDE.md when the user asks to create or use a VCC skill. Select the 
 - [WebDecks](https://mguhlin.github.io/vcc/agent-skills/webdecks/SKILL.md): `webdecks`. [Readable guide](https://mguhlin.github.io/vcc/guides/skills.html#webdecks).
 - [Android Release Audit](https://mguhlin.github.io/vcc/agent-skills/android-release-audit/SKILL.md): `android-release-audit`. [Readable guide](https://mguhlin.github.io/vcc/guides/skills.html#android-release-audit).
 - [Write With a Clear Voice](https://mguhlin.github.io/vcc/agent-skills/write-with-a-clear-voice/SKILL.md): `write-with-a-clear-voice`. [Readable guide](https://mguhlin.github.io/vcc/guides/skills.html#write-with-a-clear-voice).
+- [Illustrated Field Guide](https://mguhlin.github.io/vcc/agent-skills/illustrated-field-guide/SKILL.md): `illustrated-field-guide`. [Readable guide](https://mguhlin.github.io/vcc/guides/skills.html#illustrated-field-guide).
