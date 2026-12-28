@@ -126,6 +126,22 @@ def concept_image(item):
         text(572,338,'A−   A+   /   Timer',22)
         text(48,430,'Project · Present · Read on a phone · Print',25)
         text(48,470,'Keep the notes, controls, and reading layout together.',21,'#3c546c')
+    elif slug == 'illustrated-field-guide':
+        text(60,122,'1. Why does one half equal two fourths?',34,serif=True)
+        line(60,144,895)
+        for y,n in [(168,2),(239,4)]:
+            for j in range(n):
+                box(145+j*640//n,y,640//n,54,'#24384c' if j<n//2 else '#fff')
+            text(810,y+37,f'{n//2}/{n}',27)
+        line(60,321,895)
+        text(60,365,'Same whole, same amount',27,serif=True)
+        text(60,407,'Both shaded parts end at',23)
+        text(60,442,'the same point.',23)
+        parts.append('<path d="M478 342V465" stroke="#8499b0" stroke-width="2"/>')
+        text(510,362,'TRY IT',21)
+        text(510,397,'1   Draw a strip of eighths.',21)
+        text(510,429,'2   Shade the same amount.',21)
+        text(510,461,'3   Explain the match.',21)
     elif slug == 'write-with-a-clear-voice':
         text(54,127,'What does the evidence support?',32,serif=True)
         box(54,158,850,99)

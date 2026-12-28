@@ -390,5 +390,17 @@
       "references/edit-the-story.webp"
     ],
     "use": "Use Write With a Clear Voice to revise my draft for its intended reader. Preserve my voice, keep uncertainty visible and never invent personal experience. Return clean copy and explain the most important change."
+  },
+  {
+    "slug": "illustrated-field-guide",
+    "title": "Illustrated Field Guide",
+    "category": "Instructional design",
+    "summary": "Turn any subject into a printable black-and-white handout or a series of lessons with labeled diagrams and three practice steps.",
+    "project": "Illustrated Field Guide",
+    "concept": "Two equal strips show that one half and two fourths end at the same point. Readers draw eighths and explain the match.",
+    "origin": "Original VCC workflow based on supplied field guide examples",
+    "group": "Original VCC workflows",
+    "bundle": "downloads/illustrated-field-guide.zip",
+    "use": "Use Illustrated Field Guide to make a one-page handout on [subject] for [audience]. Teach one idea with a labeled diagram, a short explanation and three practice steps. Return printable HTML."
   }
 ]
