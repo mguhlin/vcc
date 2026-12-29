@@ -1,6 +1,6 @@
 # Reusable skills
 
-Skills give your AI assistant clear instructions for a repeatable task. Browse 30 workflows, copy a skill or download its agent-ready file, and adapt the included project prompt. Each entry includes [setup guidance](../AGENT_GUIDE.md), downloads, and a concept image. Review and test the results before sharing.
+Skills give your AI assistant clear instructions for a repeatable task. Browse 31 workflows, copy a skill or download its agent-ready file, and adapt the included project prompt. Each entry includes [setup guidance](../AGENT_GUIDE.md), downloads, and a concept image. Review and test the results before sharing.
 
 ## From instructions to a working tool
 
@@ -13,6 +13,8 @@ Most starter projects use guided forms and prompts without requiring a live AI s
 
 ## Illustrated handouts
 
+[Life & Business Dashboard](skills.html#life-business-dashboard) asks about your routines before creating a dashboard for goals, daily tasks, finances, projects, habits and weekly progress.
+
 [Illustrated Field Guide](skills.html#illustrated-field-guide) pairs a labeled diagram with a short explanation and three practice steps. Copy the project prompt to adapt it to your subject.
 
 ## Writing workshop
@@ -23,6 +25,6 @@ Most starter projects use guided forms and prompts without requiring a live AI s
 
 The first seven skills were supplied by Miguel Guhlin for VCC. SIFT credits Mike Caulfield's framework. Compare Options and Source Integrity are self-contained adaptations of Miguel Guhlin's CC0 skills in [mguhlin/creations](https://github.com/mguhlin/creations/tree/main/architect/skills/packages). The 14 creator adaptations add critical thinking, ethical decisions, district planning, policy work, workshop and proposal design, instructional coaching, storytelling, learning calendars, authorized video archiving, and careful text/file cleanup. See [sources and changes](../skills/SOURCES.md) and [credits and reuse](../CREDITS.md).
 
-[Download all 30 skills, project prompts, and concept images](../downloads/reusable-skills.zip). The [complete VCC download](../downloads/vcc-complete.zip) also includes this collection.
+[Download all 31 skills, project prompts, and concept images](../downloads/reusable-skills.zip). The [complete VCC download](../downloads/vcc-complete.zip) also includes this collection.
 
 Browse and copy locally after downloading. Copy buttons work when the browser grants clipboard access; otherwise select the text and use your device's copy command. No accounts, uploaded documents, or AI API calls are used by this library.

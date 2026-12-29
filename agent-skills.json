@@ -345,6 +345,15 @@
       "guide_url": "https://mguhlin.github.io/vcc/guides/skills.html#illustrated-field-guide",
       "skill_url": "https://mguhlin.github.io/vcc/agent-skills/illustrated-field-guide/SKILL.md",
       "license": "CC-BY-4.0"
+    },
+    {
+      "name": "life-business-dashboard",
+      "title": "Life & Business Dashboard",
+      "description": "Use for productivity. Start with a short interview, then build an interactive dashboard for goals, daily tasks, finances, projects, habits and weekly progress.",
+      "source_url": "https://mguhlin.github.io/vcc/skills/life-business-dashboard/SKILL.md",
+      "guide_url": "https://mguhlin.github.io/vcc/guides/skills.html#life-business-dashboard",
+      "skill_url": "https://mguhlin.github.io/vcc/agent-skills/life-business-dashboard/SKILL.md",
+      "license": "CC-BY-4.0"
     }
   ]
 }

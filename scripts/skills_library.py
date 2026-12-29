@@ -126,6 +126,20 @@ def concept_image(item):
         text(572,338,'A−   A+   /   Timer',22)
         text(48,430,'Project · Present · Read on a phone · Print',25)
         text(48,470,'Keep the notes, controls, and reading layout together.',21,'#3c546c')
+    elif slug == 'life-business-dashboard':
+        text(56,122,'Today',32,serif=True)
+        text(552,122,'Weekly progress',32,serif=True)
+        line(56,142,904)
+        for i,(label,value) in enumerate([('Daily tasks','Done · Send the outline'),('Projects','Family literacy night'),('Finances','Net cash   $375')]):
+            y=186+i*104
+            text(56,y,label,20,'#376177')
+            text(56,y+35,value,25)
+        for i,(label,n,total) in enumerate([('Workshops booked',2,4),('Writing days',2,3),('Tasks completed',4,5)]):
+            y=187+i*104
+            text(552,y,label,21)
+            text(828,y,f'{n} of {total}',20)
+            box(552,y+17,350,16)
+            box(552,y+17,350*n/total,16,'#12665c')
     elif slug == 'illustrated-field-guide':
         text(60,122,'1. Why does one half equal two fourths?',34,serif=True)
         line(60,144,895)

@@ -106,3 +106,7 @@ Original VCC educational guidance by Miguel Guhlin, CC BY 4.0, adapted from the 
 ## Illustrated Field Guide
 
 [Illustrated Field Guide](illustrated-field-guide/SKILL.md) adapts the page structure of supplied examples from *The Art of Thinking* for classroom use. The instructions, prompt and fraction diagram are original. The reference images are not distributed.
+
+## Life & Business Dashboard
+
+[Life & Business Dashboard](life-business-dashboard/SKILL.md) expands a dashboard prompt supplied by Miguel Guhlin. The interview, workflow, project prompt and example are original VCC materials licensed under CC BY 4.0.
