@@ -402,5 +402,17 @@
     "group": "Original VCC workflows",
     "bundle": "downloads/illustrated-field-guide.zip",
     "use": "Use Illustrated Field Guide to make a one-page handout on [subject] for [audience]. Teach one idea with a labeled diagram, a short explanation and three practice steps. Return printable HTML."
+  },
+  {
+    "slug": "life-business-dashboard",
+    "title": "Life & Business Dashboard",
+    "category": "Productivity",
+    "summary": "Start with a short interview, then build an interactive dashboard for goals, daily tasks, finances, projects, habits and weekly progress.",
+    "project": "My week at a glance",
+    "concept": "A workshop facilitator tracks bookings, checks off a task and reviews cash flow and writing habits for the week.",
+    "origin": "Original VCC workflow adapted from a user-supplied dashboard prompt",
+    "group": "Original VCC workflows",
+    "bundle": "downloads/life-business-dashboard.zip",
+    "use": "Use Life & Business Dashboard to organize my personal and business routines. Ask what I need to see each morning and how I judge a good week. Wait for my answers before building."
   }
 ]
