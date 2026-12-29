@@ -414,5 +414,17 @@
     "group": "Original VCC workflows",
     "bundle": "downloads/life-business-dashboard.zip",
     "use": "Use Life & Business Dashboard to organize my personal and business routines. Ask what I need to see each morning and how I judge a good week. Wait for my answers before building."
+  },
+  {
+    "slug": "one-page-reflection",
+    "title": "The One-Page Reflection",
+    "category": "Instructional design",
+    "summary": "Compare three decisions with what actually happened, then choose one next step for a lesson, coaching cycle or year in review.",
+    "project": "Who spoke up in math class?",
+    "concept": "In a fictional math class, seven students volunteered after quiet thinking time, six after a partner talk and three after an open question. The teacher will track who speaks next week.",
+    "origin": "Original VCC layout adaptation of a supplied reflection example using Peter Drucker’s feedback analysis",
+    "group": "Original VCC workflows",
+    "bundle": "downloads/one-page-reflection.zip",
+    "use": "Use The One-Page Reflection to compare three expectations with my results for [topic]. Ask for missing evidence, label reconstructed expectations and create a printable infographic with one next step."
   }
 ]

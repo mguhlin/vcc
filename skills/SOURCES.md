@@ -110,3 +110,7 @@ Original VCC educational guidance by Miguel Guhlin, CC BY 4.0, adapted from the 
 ## Life & Business Dashboard
 
 [Life & Business Dashboard](life-business-dashboard/SKILL.md) expands a dashboard prompt supplied by Miguel Guhlin. The interview, workflow, project prompt and example are original VCC materials licensed under CC BY 4.0.
+
+## The One-Page Reflection
+
+Original VCC instructions and fictional classroom example adapted from a supplied reflection graphic. The feedback analysis method is credited to Peter Drucker, “Managing Oneself.”

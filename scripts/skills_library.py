@@ -126,6 +126,19 @@ def concept_image(item):
         text(572,338,'A−   A+   /   Timer',22)
         text(48,430,'Project · Present · Read on a phone · Print',25)
         text(48,470,'Keep the notes, controls, and reading layout together.',21,'#3c546c')
+    elif slug == 'one-page-reflection':
+        text(48,100,'Fictional classroom example',20)
+        for i,(label,count) in enumerate([('Give quiet thinking time',7),('Try partner talk',6),('Ask an open question',3)]):
+            y=114+i*98
+            box(48,y,864,38,'#48204a')
+            text(62,y+26,label,21,'#ffffff')
+            box(48,y+38,432,48,'#fffaf0')
+            box(480,y+38,432,48,'#f4c9ad' if i==2 else '#f5cc68')
+            text(62,y+69,'I expected 4 volunteers.',20)
+            text(494,y+69,f'{count} students volunteered.',20)
+        box(48,410,864,70,'#205d5c')
+        text(62,438,'More students volunteered after time to think or talk.',21,'#ffffff')
+        text(62,465,'Next week I’ll track who speaks, including first-time volunteers.',20,'#ffffff')
     elif slug == 'life-business-dashboard':
         text(56,122,'Today',32,serif=True)
         text(552,122,'Weekly progress',32,serif=True)

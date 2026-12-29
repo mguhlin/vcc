@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+<title id="title">Who spoke up in math class?</title><desc id="desc">In a fictional math class, seven students volunteered after quiet thinking time, six after a partner talk and three after an open question. The teacher will track who speaks next week.</desc>
+<rect width="960" height="520" fill="#dce7f2"/>
+<path d="M24 68H936V496H24Z" fill="#fff" stroke="#8499b0" stroke-width="2"/>
+<text x="24" y="44" font-family="Georgia,serif" font-size="30" fill="#152d48">Who spoke up in math class?</text>
+<text x="48" y="100" font-family="system-ui,sans-serif" font-size="20" fill="#152d48">Fictional classroom example</text>
+<rect x="48" y="114" width="864" height="38" fill="#48204a" stroke="#8499b0"/>
+<text x="62" y="140" font-family="system-ui,sans-serif" font-size="21" fill="#ffffff">Give quiet thinking time</text>
+<rect x="48" y="152" width="432" height="48" fill="#fffaf0" stroke="#8499b0"/>
+<rect x="480" y="152" width="432" height="48" fill="#f5cc68" stroke="#8499b0"/>
+<text x="62" y="183" font-family="system-ui,sans-serif" font-size="20" fill="#152d48">I expected 4 volunteers.</text>
+<text x="494" y="183" font-family="system-ui,sans-serif" font-size="20" fill="#152d48">7 students volunteered.</text>
+<rect x="48" y="212" width="864" height="38" fill="#48204a" stroke="#8499b0"/>
+<text x="62" y="238" font-family="system-ui,sans-serif" font-size="21" fill="#ffffff">Try partner talk</text>
+<rect x="48" y="250" width="432" height="48" fill="#fffaf0" stroke="#8499b0"/>
+<rect x="480" y="250" width="432" height="48" fill="#f5cc68" stroke="#8499b0"/>
+<text x="62" y="281" font-family="system-ui,sans-serif" font-size="20" fill="#152d48">I expected 4 volunteers.</text>
+<text x="494" y="281" font-family="system-ui,sans-serif" font-size="20" fill="#152d48">6 students volunteered.</text>
+<rect x="48" y="310" width="864" height="38" fill="#48204a" stroke="#8499b0"/>
+<text x="62" y="336" font-family="system-ui,sans-serif" font-size="21" fill="#ffffff">Ask an open question</text>
+<rect x="48" y="348" width="432" height="48" fill="#fffaf0" stroke="#8499b0"/>
+<rect x="480" y="348" width="432" height="48" fill="#f4c9ad" stroke="#8499b0"/>
+<text x="62" y="379" font-family="system-ui,sans-serif" font-size="20" fill="#152d48">I expected 4 volunteers.</text>
+<text x="494" y="379" font-family="system-ui,sans-serif" font-size="20" fill="#152d48">3 students volunteered.</text>
+<rect x="48" y="410" width="864" height="70" fill="#205d5c" stroke="#8499b0"/>
+<text x="62" y="438" font-family="system-ui,sans-serif" font-size="21" fill="#ffffff">More students volunteered after time to think or talk.</text>
+<text x="62" y="465" font-family="system-ui,sans-serif" font-size="20" fill="#ffffff">Next week I’ll track who speaks, including first-time volunteers.</text>
+</svg>

@@ -354,6 +354,15 @@
       "guide_url": "https://mguhlin.github.io/vcc/guides/skills.html#life-business-dashboard",
       "skill_url": "https://mguhlin.github.io/vcc/agent-skills/life-business-dashboard/SKILL.md",
       "license": "CC-BY-4.0"
+    },
+    {
+      "name": "one-page-reflection",
+      "title": "The One-Page Reflection",
+      "description": "Use for instructional design. Compare three decisions with what actually happened, then choose one next step for a lesson, coaching cycle or year in review.",
+      "source_url": "https://mguhlin.github.io/vcc/skills/one-page-reflection/SKILL.md",
+      "guide_url": "https://mguhlin.github.io/vcc/guides/skills.html#one-page-reflection",
+      "skill_url": "https://mguhlin.github.io/vcc/agent-skills/one-page-reflection/SKILL.md",
+      "license": "CC-BY-4.0"
     }
   ]
 }
