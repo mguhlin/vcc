@@ -354,6 +354,24 @@
       "guide_url": "https://mguhlin.github.io/vcc/guides/skills.html#life-business-dashboard",
       "skill_url": "https://mguhlin.github.io/vcc/agent-skills/life-business-dashboard/SKILL.md",
       "license": "CC-BY-4.0"
+    },
+    {
+      "name": "website-analytics-check",
+      "title": "Website Analytics Check",
+      "description": "Use for website analytics. Check GA4 and Search Console setup, catch duplicate events and test whether your site counts completed registrations, inquiries or purchases correctly.",
+      "source_url": "https://mguhlin.github.io/vcc/skills/website-analytics-check/SKILL.md",
+      "guide_url": "https://mguhlin.github.io/vcc/guides/skills.html#website-analytics-check",
+      "skill_url": "https://mguhlin.github.io/vcc/agent-skills/website-analytics-check/SKILL.md",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "daily-website-brief",
+      "title": "Daily Website Brief",
+      "description": "Use for website analytics. Compare website traffic, search results, registrations and sales. Flag incomplete data and recommend one action for today.",
+      "source_url": "https://mguhlin.github.io/vcc/skills/daily-website-brief/SKILL.md",
+      "guide_url": "https://mguhlin.github.io/vcc/guides/skills.html#daily-website-brief",
+      "skill_url": "https://mguhlin.github.io/vcc/agent-skills/daily-website-brief/SKILL.md",
+      "license": "CC-BY-4.0"
     }
   ]
 }

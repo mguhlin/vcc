@@ -110,3 +110,7 @@ Original VCC educational guidance by Miguel Guhlin, CC BY 4.0, adapted from the 
 ## Life & Business Dashboard
 
 [Life & Business Dashboard](life-business-dashboard/SKILL.md) expands a dashboard prompt supplied by Miguel Guhlin. The interview, workflow, project prompt and example are original VCC materials licensed under CC BY 4.0.
+
+## Website setup and reporting
+
+[Website Analytics Check](website-analytics-check/SKILL.md) and [Daily Website Brief](daily-website-brief/SKILL.md) adapt Miguel Guhlin’s analytics setup and executive reporting prompts for use on other websites. The skills, project prompts and illustrated examples are VCC materials under CC BY 4.0. The examples use fictional workshop data. Google’s documentation is linked in each skill. The original account details and delivery instructions are excluded.

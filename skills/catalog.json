@@ -414,5 +414,29 @@
     "group": "Original VCC workflows",
     "bundle": "downloads/life-business-dashboard.zip",
     "use": "Use Life & Business Dashboard to organize my personal and business routines. Ask what I need to see each morning and how I judge a good week. Wait for my answers before building."
+  },
+  {
+    "slug": "website-analytics-check",
+    "title": "Website Analytics Check",
+    "category": "Website analytics",
+    "summary": "Check GA4 and Search Console setup, catch duplicate events and test whether your site counts completed registrations, inquiries or purchases correctly.",
+    "project": "Does a reload count twice?",
+    "concept": "A fictional workshop test shows zero registrations after an error, one after success and still one after a reload.",
+    "origin": "Adapted from a prompt by Miguel Guhlin",
+    "group": "Original VCC workflows",
+    "bundle": "downloads/website-analytics-check.zip",
+    "use": "Use Website Analytics Check on [URL] for [goal]. Review the evidence without changing settings. Show what counts once, what fails and what still needs testing."
+  },
+  {
+    "slug": "daily-website-brief",
+    "title": "Daily Website Brief",
+    "category": "Website analytics",
+    "summary": "Compare website traffic, search results, registrations and sales. Flag incomplete data and recommend one action for today.",
+    "project": "Which number can I use this morning?",
+    "concept": "A sample workshop report compares four registrations with two last week. The traffic source is still pending.",
+    "origin": "Adapted from a prompt by Miguel Guhlin",
+    "group": "Original VCC workflows",
+    "bundle": "downloads/daily-website-brief.zip",
+    "use": "Use Daily Website Brief with [aggregate sources] for [site] in [time zone]. Give me a one-time preview with confirmed outcomes, gaps and one next step. Leave scheduling and sharing unchanged."
   }
 ]

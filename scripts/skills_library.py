@@ -126,6 +126,36 @@ def concept_image(item):
         text(572,338,'A−   A+   /   Timer',22)
         text(48,430,'Project · Present · Read on a phone · Print',25)
         text(48,470,'Keep the notes, controls, and reading layout together.',21,'#3c546c')
+    elif slug == 'website-analytics-check':
+        text(56,119,'Workshop signup · Sample test',28,serif=True)
+        box(54,149,850,61,'#dce7f2')
+        for x,label in [(74,'Visitor action'),(489,'New seats'),(720,'Total seats')]:
+            text(x,188,label,22,'#1c528d')
+        for i,(step,added,total) in enumerate([
+            ('Leave a required field blank','0','0'),
+            ('Complete registration','1','1'),
+            ('Reload the confirmation','0','1')
+        ]):
+            y=255+i*68
+            text(74,y,step,23)
+            text(534,y,added,25)
+            text(769,y,total,25,'#12665c')
+            line(54,y+21,904)
+        text(74,462,'One saved record means one reserved seat.',26,'#12665c')
+    elif slug == 'daily-website-brief':
+        text(56,119,'Confirmed signups · Sample workshop',28,serif=True)
+        line(56,147,903)
+        for i,(label,n) in enumerate([('Last Thursday',2),('Yesterday',4)]):
+            y=177+i*67
+            text(55,y+26,label,23)
+            box(292,y,n*129,34,'#1c528d' if i==0 else '#12665c')
+            text(309+n*129,y+26,str(n),26)
+        text(56,340,'Registration list',22,'#3c546c')
+        text(350,340,'Two more signups',24)
+        text(56,387,'Traffic source',22,'#3c546c')
+        text(350,387,'Still processing',24,'#86341d')
+        box(54,416,850,61,'#e5f5ee')
+        text(74,455,'Next step · Check referrals when the report is complete.',23,'#165944')
     elif slug == 'life-business-dashboard':
         text(56,122,'Today',32,serif=True)
         text(552,122,'Weekly progress',32,serif=True)

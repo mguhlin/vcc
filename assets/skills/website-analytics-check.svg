@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+<title id="title">Does a reload count twice?</title><desc id="desc">A fictional workshop test shows zero registrations after an error, one after success and still one after a reload.</desc>
+<rect width="960" height="520" fill="#dce7f2"/>
+<path d="M24 68H936V496H24Z" fill="#fff" stroke="#8499b0" stroke-width="2"/>
+<text x="24" y="44" font-family="Georgia,serif" font-size="30" fill="#152d48">Does a reload count twice?</text>
+<text x="56" y="119" font-family="Georgia,serif" font-size="28" fill="#152d48">Workshop signup · Sample test</text>
+<rect x="54" y="149" width="850" height="61" fill="#dce7f2" stroke="#8499b0"/>
+<text x="74" y="188" font-family="system-ui,sans-serif" font-size="22" fill="#1c528d">Visitor action</text>
+<text x="489" y="188" font-family="system-ui,sans-serif" font-size="22" fill="#1c528d">New seats</text>
+<text x="720" y="188" font-family="system-ui,sans-serif" font-size="22" fill="#1c528d">Total seats</text>
+<text x="74" y="255" font-family="system-ui,sans-serif" font-size="23" fill="#152d48">Leave a required field blank</text>
+<text x="534" y="255" font-family="system-ui,sans-serif" font-size="25" fill="#152d48">0</text>
+<text x="769" y="255" font-family="system-ui,sans-serif" font-size="25" fill="#12665c">0</text>
+<path d="M54 276H904" stroke="#c5d1df" stroke-width="2"/>
+<text x="74" y="323" font-family="system-ui,sans-serif" font-size="23" fill="#152d48">Complete registration</text>
+<text x="534" y="323" font-family="system-ui,sans-serif" font-size="25" fill="#152d48">1</text>
+<text x="769" y="323" font-family="system-ui,sans-serif" font-size="25" fill="#12665c">1</text>
+<path d="M54 344H904" stroke="#c5d1df" stroke-width="2"/>
+<text x="74" y="391" font-family="system-ui,sans-serif" font-size="23" fill="#152d48">Reload the confirmation</text>
+<text x="534" y="391" font-family="system-ui,sans-serif" font-size="25" fill="#152d48">0</text>
+<text x="769" y="391" font-family="system-ui,sans-serif" font-size="25" fill="#12665c">1</text>
+<path d="M54 412H904" stroke="#c5d1df" stroke-width="2"/>
+<text x="74" y="462" font-family="system-ui,sans-serif" font-size="26" fill="#12665c">One saved record means one reserved seat.</text>
+</svg>

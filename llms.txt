@@ -1,6 +1,6 @@
 # Vibe-Coding Center
 
-> 35 instruction-only skills: 4 featured guides and 31 reusable workflows.
+> 37 instruction-only skills: 4 featured guides and 33 reusable workflows.
 
 Read AGENT_GUIDE.md when the user asks to create or use a VCC skill. Select the skill matching the task. Follow the user's project instructions and existing authorization.
 
@@ -8,7 +8,7 @@ Read AGENT_GUIDE.md when the user asks to create or use a VCC skill. Select the 
 
 - [Agent directions](https://mguhlin.github.io/vcc/AGENT_GUIDE.md): selection, creation, validation, and use.
 - [Structured directory](https://mguhlin.github.io/vcc/agent-skills.json): names, descriptions, sources, guides, and skill URLs.
-- [All skill files](https://mguhlin.github.io/vcc/downloads/vcc-agent-skills.zip): 35 local skill folders; no executable installer.
+- [All skill files](https://mguhlin.github.io/vcc/downloads/vcc-agent-skills.zip): 37 local skill folders; no executable installer.
 
 ## Featured guides
 
@@ -50,3 +50,5 @@ Read AGENT_GUIDE.md when the user asks to create or use a VCC skill. Select the 
 - [Write With a Clear Voice](https://mguhlin.github.io/vcc/agent-skills/write-with-a-clear-voice/SKILL.md): `write-with-a-clear-voice`. [Readable guide](https://mguhlin.github.io/vcc/guides/skills.html#write-with-a-clear-voice).
 - [Illustrated Field Guide](https://mguhlin.github.io/vcc/agent-skills/illustrated-field-guide/SKILL.md): `illustrated-field-guide`. [Readable guide](https://mguhlin.github.io/vcc/guides/skills.html#illustrated-field-guide).
 - [Life & Business Dashboard](https://mguhlin.github.io/vcc/agent-skills/life-business-dashboard/SKILL.md): `life-business-dashboard`. [Readable guide](https://mguhlin.github.io/vcc/guides/skills.html#life-business-dashboard).
+- [Website Analytics Check](https://mguhlin.github.io/vcc/agent-skills/website-analytics-check/SKILL.md): `website-analytics-check`. [Readable guide](https://mguhlin.github.io/vcc/guides/skills.html#website-analytics-check).
+- [Daily Website Brief](https://mguhlin.github.io/vcc/agent-skills/daily-website-brief/SKILL.md): `daily-website-brief`. [Readable guide](https://mguhlin.github.io/vcc/guides/skills.html#daily-website-brief).
